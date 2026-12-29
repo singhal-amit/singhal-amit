@@ -8,13 +8,13 @@
 
 <!-- Recent Projects -->
 
-## 📌 Recent Projects <a rel="noopener" href="https://drive.google.com/file/d/1lZSqqnH42Y3_wTx_Vl-aWXxJfTzC3FQj/view?usp=drive_link"><img align="right" src="https://img.shields.io/badge/View-Resume-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white" alt="Amit Singhal Resume"></a> <img align="right" src="https://komarev.com/ghpvc/?username=singhal-amit&color=blue&style=for-the-badge&label=Visitors" alt="Profile Views">
+## 📌 Recent Projects <img align="right" src="https://komarev.com/ghpvc/?username=singhal-amit&color=blue&style=for-the-badge&label=Visitors" alt="Profile Views">
 
 <div align="center">
 <table>
     <tr>
-        <td width="50%" valign="top">
-            <a href="https://github.com/singhal-amit/singhal-amit"><img align="center" src="https://github-readme-stats-lilac-chi-70.vercel.app/api/pin/?username=singhal-amit&repo=singhal-amit&theme=vision-friendly-dark" /></a>
+         <td width="50%" valign="center">
+            <a href="https://github.com/singhal-amit/LeetCode-Badges"><img align="center" src="https://github-readme-stats-lilac-chi-70.vercel.app/api/pin/?username=singhal-amit&repo=LeetCode-Badges&theme=vision-friendly-dark" /></a>
         </td>
         <td width="50%" valign="center">
             <a href="https://github.com/singhal-amit/Sky-Now"><img align="center" src="https://github-readme-stats-lilac-chi-70.vercel.app/api/pin/?username=singhal-amit&repo=sky-now&theme=vision-friendly-dark" /></a>
@@ -24,8 +24,8 @@
         <td width="50%" valign="top">
             <a href="https://github.com/singhal-amit/Note-Keeper"><img align="center" src="https://github-readme-stats-lilac-chi-70.vercel.app/api/pin/?username=singhal-amit&repo=Note-Keeper&theme=vision-friendly-dark" /></a>
         </td>
-        <td width="50%" valign="center">
-            <a href="https://github.com/singhal-amit/LeetCode-Badges"><img align="center" src="https://github-readme-stats-lilac-chi-70.vercel.app/api/pin/?username=singhal-amit&repo=LeetCode-Badges&theme=vision-friendly-dark" /></a>
+        <td width="50%" valign="top">
+            <a href="https://github.com/singhal-amit/Login-SignUp-Website"><img align="center" src="https://github-readme-stats-lilac-chi-70.vercel.app/api/pin/?username=singhal-amit&repo=Login-SignUp-Website&theme=vision-friendly-dark" /></a>
         </td>
     </tr>
 </table>
